@@ -1,0 +1,337 @@
+{
+  "compressionlevel": -1,
+  "height": 22,
+  "width": 40,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "infinite": false,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.10.2",
+  "version": "1.10",
+  "type": "map",
+  "nextlayerid": 3,
+  "nextobjectid": 10,
+  "layers": [
+    {
+      "id": 1,
+      "name": "roads",
+      "type": "objectgroup",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 1,
+          "name": "road-1",
+          "type": "",
+          "x": 100,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 200,
+              "y": 0
+            },
+            {
+              "x": 300,
+              "y": 0
+            },
+            {
+              "x": 540,
+              "y": 0
+            },
+            {
+              "x": 880,
+              "y": 0
+            },
+            {
+              "x": 1000,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "road-2",
+          "type": "",
+          "x": 100,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 280
+            },
+            {
+              "x": 150,
+              "y": 280
+            },
+            {
+              "x": 300,
+              "y": 280
+            },
+            {
+              "x": 860,
+              "y": 280
+            },
+            {
+              "x": 1000,
+              "y": 280
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "road-3",
+          "type": "",
+          "x": 400,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 280
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "road-4",
+          "type": "",
+          "x": 1100,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "places",
+      "type": "objectgroup",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 5,
+          "name": "pen-cow",
+          "type": "",
+          "x": 190,
+          "y": 170,
+          "width": 220,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "animal"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 300
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            },
+            {
+              "name": "animal",
+              "type": "string",
+              "value": "cow"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "pen-pig",
+          "type": "",
+          "x": 530,
+          "y": 170,
+          "width": 220,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "animal"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 640
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            },
+            {
+              "name": "animal",
+              "type": "string",
+              "value": "pig"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "pen-rabbit",
+          "type": "",
+          "x": 870,
+          "y": 170,
+          "width": 220,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "animal"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 980
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            },
+            {
+              "name": "animal",
+              "type": "string",
+              "value": "rabbit"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "patch",
+          "type": "",
+          "x": 150,
+          "y": 450,
+          "width": 200,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "patch"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 3
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 250
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 580
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "garage",
+          "type": "",
+          "x": 860,
+          "y": 450,
+          "width": 200,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "garage"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 4
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 960
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 580
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

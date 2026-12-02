@@ -1,0 +1,363 @@
+{
+  "compressionlevel": -1,
+  "height": 22,
+  "width": 40,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "infinite": false,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.10.2",
+  "version": "1.10",
+  "type": "map",
+  "nextlayerid": 3,
+  "nextobjectid": 11,
+  "layers": [
+    {
+      "id": 1,
+      "name": "roads",
+      "type": "objectgroup",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 1,
+          "name": "road-1",
+          "type": "",
+          "x": 100,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 100,
+              "y": 0
+            },
+            {
+              "x": 340,
+              "y": 0
+            },
+            {
+              "x": 580,
+              "y": 0
+            },
+            {
+              "x": 680,
+              "y": 0
+            },
+            {
+              "x": 820,
+              "y": 0
+            },
+            {
+              "x": 1060,
+              "y": 0
+            },
+            {
+              "x": 1130,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "road-2",
+          "type": "",
+          "x": 100,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 310
+            },
+            {
+              "x": 340,
+              "y": 310
+            },
+            {
+              "x": 540,
+              "y": 310
+            },
+            {
+              "x": 680,
+              "y": 310
+            },
+            {
+              "x": 900,
+              "y": 310
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "road-3",
+          "type": "",
+          "x": 440,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 310
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "road-4",
+          "type": "",
+          "x": 780,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 310
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "places",
+      "type": "objectgroup",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 5,
+          "name": "house-1",
+          "type": "",
+          "x": 110,
+          "y": 170,
+          "width": 180,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "house"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 200
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "house-2",
+          "type": "",
+          "x": 350,
+          "y": 170,
+          "width": 180,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "house"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 440
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "house-3",
+          "type": "",
+          "x": 590,
+          "y": 170,
+          "width": 180,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "house"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 680
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "house-4",
+          "type": "",
+          "x": 830,
+          "y": 170,
+          "width": 180,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "house"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 3
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 920
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "house-5",
+          "type": "",
+          "x": 1070,
+          "y": 170,
+          "width": 180,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "house"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 4
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 1160
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "garage",
+          "type": "",
+          "x": 540,
+          "y": 480,
+          "width": 200,
+          "height": 130,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "garage"
+            },
+            {
+              "name": "slot",
+              "type": "int",
+              "value": 5
+            },
+            {
+              "name": "doorX",
+              "type": "int",
+              "value": 640
+            },
+            {
+              "name": "doorY",
+              "type": "int",
+              "value": 610
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
